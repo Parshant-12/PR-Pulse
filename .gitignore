@@ -1,0 +1,5 @@
+Backend/.env
+Backend/venv
+Frontend/node_modules
+Report_Generator
+Backend/__pycache__

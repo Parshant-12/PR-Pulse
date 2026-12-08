@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+unidiff
+google-genai
+pydantic
+python-dotenv
+redis
+sqlalchemy
+pg8000

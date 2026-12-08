@@ -3,3 +3,4 @@ Backend/venv
 Frontend/node_modules
 Report_Generator
 Backend/__pycache__
+Frontend/.env

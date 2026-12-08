@@ -66,6 +66,14 @@ To use a different backend URL, create `Frontend/.env`:
 VITE_API_URL=http://localhost:8000
 ```
 
+For deployment, set `VITE_API_URL` in the frontend host to the public backend URL. In the backend host, set `CORS_ORIGINS` to a comma-separated list of allowed frontend origins, for example:
+
+```env
+CORS_ORIGINS=https://pr-pulse-two.vercel.app
+```
+
+Redeploy both services after changing environment variables.
+
 ## Usage
 
 Enter a public GitHub pull request URL, for example:
